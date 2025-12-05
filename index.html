@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>책과 쉼표 | 프리미엄 도서 대여점</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&family=Song+Myung&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">책과 쉼표</div>
+        <ul class="nav-links">
+            <li><a href="#hero">홈</a></li>
+            <li><a href="#about">이용안내</a></li>
+            <li><a href="#books">도서목록</a></li>
+            <li><a href="#contact">오시는 길</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>책과 커피,<br>그리고 여유 한 잔</h1>
+            <p>당신의 일상에 쉼표를 찍어드리는 공간입니다.</p>
+            <a href="#about" class="btn-main">이용 방법 알아보기</a>
+        </div>
+    </section>
+
+    <!-- About / Rules Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>이용 안내</h2>
+                <p>책과 쉼표를 200% 즐기는 방법</p>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <i class="fas fa-coffee"></i>
+                    <h3>매장 이용은 자유롭게</h3>
+                    <p>향긋한 커피 한 잔과 함께<br>매장에서 책을 읽는 것은<br>언제나 환영입니다.</p>
+                </div>
+                <div class="feature-card highlight">
+                    <i class="fas fa-book-reader"></i>
+                    <h3>대여는 1권당 2,000원</h3>
+                    <p>마음에 드는 책을 집에서?<br>저렴한 가격으로<br>일주일간 대여해 드립니다.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shopping-basket"></i>
+                    <h3>소장하고 싶다면?</h3>
+                    <p>책이 마음에 쏙 드셨나요?<br>새 책 주문 및 중고 구매도<br>가능합니다. (가격 별도)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Gallery Section -->
+    <section id="books">
+        <div class="container">
+            <div class="section-header">
+                <h2>추천 도서</h2>
+                <p>이달의 사서 추천 도서를 만나보세요</p>
+            </div>
+            <div class="book-grid">
+                <!-- Book 1 -->
+                <div class="book-card">
+                    <div class="book-img">
+                        <img src="images/book1.png" alt="The Midnight Secret">
+                        <div class="overlay">
+                            <button class="btn-rent">대여하기</button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>한밤의 비밀</h3>
+                        <p class="author">미스터리 소설</p>
+                        <div class="price">
+                            <span>대여 2,000원</span>
+                            <span class="buy-price">구매 15,000원</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 2 -->
+                <div class="book-card">
+                    <div class="book-img">
+                        <img src="images/book2.png" alt="Slow Living">
+                        <div class="overlay">
+                            <button class="btn-rent">대여하기</button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>느리게 살기</h3>
+                        <p class="author">라이프스타일</p>
+                        <div class="price">
+                            <span>대여 2,000원</span>
+                            <span class="buy-price">구매 18,000원</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 3 -->
+                <div class="book-card">
+                    <div class="book-img">
+                        <img src="images/book3.png" alt="Morning Grace">
+                        <div class="overlay">
+                            <button class="btn-rent">대여하기</button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>아침의 은혜</h3>
+                        <p class="author">마음을 울리는 에세이</p>
+                        <div class="price">
+                            <span>대여 2,000원</span>
+                            <span class="buy-price">구매 13,000원</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>오시는 길</h2>
+                    <p>서울시 강남구 테헤란로 123번길 45, 1층</p>
+                    <p>Tel: 02-1234-5678</p>
+                    <p>Open: 10:00 - 22:00 (연중무휴)</p>
+                </div>
+                <div class="map-placeholder">
+                    <!-- Placeholder for map -->
+                    <span>지도 보기</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 책과 쉼표. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
